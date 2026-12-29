@@ -44,29 +44,6 @@ const Illustration = ({ project, className = "" }: { project: Project; className
   />
 );
 
-/** Large slot for the lead project. */
-const Featured = ({ project }: { project: Project }) => (
-  <article className="group relative mb-6 overflow-hidden rounded-3xl border border-rule bg-surface p-7 transition-colors hover:border-ink/40 md:p-10">
-    <p className="text-ink3">{project.kind}</p>
-    <h3 className="display mt-2 text-[2.75rem] md:text-[3.5rem]">
-      <Link to={`/project/${project.id}`} className="after:absolute after:inset-0">
-        {project.title}
-      </Link>
-    </h3>
-    <p className="mt-4 max-w-[52ch] text-[1.15rem] text-ink">{project.description}</p>
-    <Illustration project={project} className="mt-8" />
-    <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
-      <Stack items={project.stack} />
-      <div className="flex items-center gap-2">
-        <RepoLink project={project} />
-        <span className="grid h-10 w-10 place-items-center rounded-full bg-ink text-bg transition-transform duration-300 group-hover:rotate-45">
-          <ArrowUpRight className="h-5 w-5" />
-        </span>
-      </div>
-    </div>
-  </article>
-);
-
 const Row = ({ project }: { project: Project }) => (
   <li className="group relative border-t border-rule last:border-b">
     <div className="relative -mx-4 grid gap-4 rounded-2xl px-4 py-8 transition-colors duration-300 group-hover:bg-surface sm:-mx-6 sm:px-6 md:grid-cols-[1fr_auto] md:gap-8">
@@ -104,8 +81,6 @@ const Row = ({ project }: { project: Project }) => (
 
 const Projects = () => {
   const { projects, t } = useContent();
-  const featured = projects.find((p) => p.featured);
-  const rest = projects.filter((p) => p !== featured);
 
   return (
     <Section
@@ -113,9 +88,8 @@ const Projects = () => {
       title={t.nav.projects}
       intro={t.sections.projectsIntro}
     >
-      {featured && <Featured project={featured} />}
       <ul>
-        {rest.map((p) => (
+        {projects.map((p) => (
           <Row key={p.id} project={p} />
         ))}
       </ul>
