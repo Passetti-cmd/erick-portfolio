@@ -16,28 +16,34 @@ export const summaryPt =
   "Engenheiro backend construindo sistemas de automação resilientes com Node.js, TypeScript e AWS.";
 
 export const metricsPt: Metric[] = [
-  { label: "Robôs em produção sob minha responsabilidade", after: 6, unit: "", display: "5–6" },
-  { label: "Tempo médio de cotação", before: 7, after: 3, unit: "min", approx: true },
-  { label: "Taxa de erro depois das minhas correções", before: 35, after: 8, unit: "%", approx: true },
+  { label: "Cotações geradas por semana", after: 6, unit: "", display: "1.000+" },
+  { label: "Tempo médio de cotação depois da reconstrução", before: 7, after: 3, unit: "min", approx: true },
+  { label: "Taxa de falha mensal depois da mesma reconstrução", before: 35, after: 4, unit: "%", approx: true },
 ];
 
 export const aboutPt = [
   "Construo e opero sistemas backend com muita automação, em produção, usando Node.js, TypeScript e Python.",
   "Gosto de problemas em que o sistema do qual dependo muda o tempo todo: portais de terceiros, redes instáveis, seletores que mudam. Minha abordagem é primeiro deixar as falhas visíveis (logs, traces, métricas) e depois torná-las rotina (retries, idempotência, runbooks claros).",
-  "Morei e estudei em Orlando, FL (2017–2019), então trabalho com tranquilidade em inglês e em times no estilo americano. Estou terminando o tecnólogo em Análise e Desenvolvimento de Sistemas (dezembro de 2026).",
+  "Morei e estudei em Orlando, FL (2017–2019), e uso inglês profissionalmente. Concluí o tecnólogo em Análise e Desenvolvimento de Sistemas em dezembro de 2026.",
 ];
 
 export const skillGroupsPt: SkillGroup[] = [
-  { title: "Base", skills: ["Node.js", "TypeScript", "JavaScript", "Python", "SQL", "Playwright"] },
   {
     title: "Backend",
-    skills: ["APIs REST", "Express", "FastAPI", "Autenticação JWT", "MySQL", "PostgreSQL", "MongoDB"],
+    skills: ["TypeScript", "JavaScript", "Python", "SQL", "Node.js", "FastAPI", "Flask", "APIs REST"],
   },
   {
-    title: "Cloud e DevOps",
-    skills: ["AWS EC2", "AWS S3", "CloudWatch", "IAM", "Docker", "CI/CD", "Git e GitHub", "Logs, traces, métricas"],
+    title: "Automação e IA",
+    skills: ["Playwright", "Puppeteer", "Web scraping", "Testes ponta a ponta", "Power Automate", "RAG", "API da OpenAI", "Agentes de IA"],
   },
-  { title: "Dados", skills: ["Pandas", "NumPy", "Pipelines ETL", "Power BI"] },
+  {
+    title: "Cloud",
+    skills: ["AWS ECS Fargate", "Lambda", "EC2", "S3", "IAM", "CloudWatch", "Docker", "GitHub Actions"],
+  },
+  {
+    title: "Dados",
+    skills: ["MySQL", "PostgreSQL", "SQLite", "DynamoDB", "MongoDB", "pandas", "ETL", "Power BI"],
+  },
 ];
 
 export const experiencePt: ExperienceItem[] = [
@@ -46,19 +52,17 @@ export const experiencePt: ExperienceItem[] = [
     company: "Saúde Bliss",
     start: "mar 2025",
     end: "atual",
-    location: "São Paulo, híbrido",
+    location: "São Paulo, remoto",
     type: "Tempo integral",
     current: true,
-    summary:
-      "Engenharia de backend e automação para uma plataforma insurtech usada por corretores de planos de saúde.",
+    summary: "Automação para corretores de planos de saúde.",
     highlights: [
-      "Sou responsável por uma frota de 5–6 robôs Playwright em produção (TypeScript/Node.js) que automatizam cotações nos portais das principais operadoras de saúde do Brasil.",
-      "Adicionei observabilidade aos robôs (logs estruturados, traces, métricas no CloudWatch) para detectar e diagnosticar falhas mais rápido.",
-      "Refatoro e fortaleço as automações continuamente conforme os portais de terceiros mudam.",
-      "Criei repositórios e templates de projeto padronizados (Golden Path) para que novos serviços comecem com uma estrutura consistente.",
-      "Opero serviços na AWS (EC2, S3, CloudWatch) e configuro políticas de IAM para controle de acesso.",
-      "Escrevo e executo queries MySQL para apoiar as operações de backend e a consistência dos dados.",
-      "Fiz o onboarding de três engenheiros seniores nos robôs de cotação e sou consultado nas decisões de arquitetura dos robôs.",
+      "Reconstruí um robô de cotação crítico em uma noite e validei com mais de 150 testes: o tempo médio caiu de ~7 para ~3 minutos e a taxa de falha mensal de ~35% para ~4%.",
+      "Opero robôs em produção, em TypeScript e Python, que geram mais de 1.000 cotações por semana nos portais das operadoras.",
+      "Construí do zero o sistema de cadastro de corretores (5 robôs, uma API e MySQL na AWS). Ele sincroniza mais de 2.500 corretores a cada hora e poupa cerca de 15 minutos de trabalho manual por corretor.",
+      "Construí uma checagem de saúde que avisa no Slack e aciona um agente do Claude, que abre um pull request com uma proposta de correção. Algumas dessas correções já foram aprovadas.",
+      "Levanto requisitos, faço demos e resolvo incidentes direto com o time de cotação e as corretoras.",
+      "Ampliei o painel de monitoramento usado por cerca de 30 pessoas e apresentei a base de código a três engenheiros seniores novos.",
     ],
   },
   {
@@ -69,9 +73,9 @@ export const experiencePt: ExperienceItem[] = [
     location: "São Paulo, presencial",
     type: "Estágio",
     highlights: [
-      "Construí pipelines ETL em SQL e Python que melhoraram a consistência dos dados e a confiabilidade dos relatórios.",
-      "Automatizei fluxos de dados recorrentes para reduzir trabalho manual.",
-      "Entreguei dashboards em Power BI e traduzi requisitos de negócio em modelos de dados.",
+      "Construí uma ferramenta com RAG e a API da OpenAI que transforma uma planilha em um relatório pronto. O time ainda usa como modelo.",
+      "Construí pipelines ETL em SQL e Python, dashboards em Power BI e fluxos no Power Automate.",
+      "Limpei e estruturei dados com pandas e um pouco de PySpark.",
     ],
   },
   {
@@ -82,9 +86,8 @@ export const experiencePt: ExperienceItem[] = [
     location: "São Paulo, presencial",
     type: "Tempo integral",
     highlights: [
-      "Dei suporte a sistemas ERP, redes e infraestrutura de usuários em um ambiente de varejo.",
-      "Automatizei tarefas rotineiras e a organização de dados para agilizar relatórios.",
-      "Levantei requisitos com usuários de negócio e os transformei em ajustes técnicos.",
+      "Dei suporte a sistemas ERP e redes.",
+      "Automatizei tarefas rotineiras com scripts em PowerShell.",
     ],
   },
 ];
@@ -95,7 +98,6 @@ export const educationPt: EducationItem[] = [
     field: "Análise e Desenvolvimento de Sistemas",
     institution: "Universidade São Judas Tadeu",
     period: "jun 2024 – dez 2026",
-    status: "Em andamento",
     note: "Fundamentos de engenharia de software, desenvolvimento backend, bancos de dados e arquitetura de sistemas.",
   },
   {
@@ -104,34 +106,19 @@ export const educationPt: EducationItem[] = [
     institution: "Bridgewater Middle School",
     period: "fev 2017 – fev 2019",
     location: "Orlando, FL, EUA",
-    note: "Dois anos de escola nos Estados Unidos, onde fiquei fluente em inglês.",
+    note: "Dois anos de escola nos Estados Unidos.",
   },
 ];
 
 export const certificationsPt: Certification[] = [
-  {
-    title: "IBM Full Stack Software Developer",
-    issuer: "IBM",
-    date: "2025",
-    skills: ["Node.js", "SQL", "DevOps", "Cloud"],
-  },
-  {
-    title: "JavaScript e TypeScript Avançado",
-    issuer: "Udemy",
-    date: "mar 2025",
-    skills: ["JavaScript", "TypeScript", "Node.js", "APIs REST"],
-  },
+  { title: "AWS Cloud Practitioner", issuer: "Amazon Web Services", date: "Em andamento", skills: ["AWS", "Cloud"] },
+  { title: "Google IT Automation with Python", issuer: "Google", date: "2026", skills: ["Python", "Automação"] },
+  { title: "IBM Full Stack Software Developer", issuer: "IBM", date: "2025", skills: ["Node.js", "SQL", "DevOps", "Cloud"] },
   {
     title: "CS50’s Introduction to Artificial Intelligence with Python",
     issuer: "HarvardX",
-    date: "dez 2024",
-    skills: ["Python", "Machine learning", "Deep learning", "IA"],
-  },
-  {
-    title: "Cientista de Dados: O Curso Completo",
-    issuer: "Udemy",
-    date: "nov 2024",
-    skills: ["Python", "SQL", "Power BI"],
+    date: "2024",
+    skills: ["Python", "Machine learning", "IA"],
   },
 ];
 
@@ -141,114 +128,186 @@ type ProjectText = Pick<
 >;
 
 const projectTextPt: Record<string, ProjectText> = {
-  "secure-task-management-api": {
-    title: "Secure Task Management API",
-    tagline: "API REST em que cada query fica restrita ao usuário que pediu.",
-    description:
-      "API RESTful com autenticação JWT e isolamento estrito de dados por usuário: validação de entrada, tratamento de erros centralizado e separação de tenants garantida no nível da query.",
+  "book-finds": {
+    title: "Book Finds",
+    tagline: "Descobre quais descontos de livros são reais e compartilha sozinho.",
+    description: "Um robô que guarda o próprio histórico de preços de livros, barra preços suspeitos, cria a imagem de cada post e compartilha os bons com um grupo de WhatsApp de mais de 30 leitores.",
     kind: "Projeto pessoal",
-    topics: ["API REST", "Autenticação", "Segurança"],
-    problem:
-      "Uma API de tarefas precisa de isolamento completo de dados e autenticação segura: cada usuário só pode acessar as próprias tarefas, e essa garantia precisa valer na query, não só na interface.",
-    solution:
-      "Uma API de gestão de tarefas com autenticação JWT stateless e isolamento por usuário no MongoDB. Ela valida toda entrada, centraliza o tratamento de erros e mantém os tenants separados em todas as queries. O Docker Compose sobe a API e o banco com um comando.",
+    topics: [
+      "Automação",
+      "Web scraping",
+      "Geração de mídia"
+    ],
+    problem: "Muita loja mostra um desconto grande ao lado de um preço que nunca foi cobrado. Sem o histórico, o leitor não tem como separar uma queda real de uma falsa.",
+    solution: "O robô lê ofertas várias vezes por dia e guarda todo preço que vê. Ele compara cada oferta com o próprio histórico, escolhe as que passam, agrupa por tema, monta a imagem e o texto e publica no horário. Um grupo privado no Telegram funciona como painel de controle.",
     challenges: [
-      "Emitir, verificar e expirar JWTs com segurança",
-      "Garantir o isolamento de dados entre usuários no banco",
-      "Validação de requisições com tipagem em TypeScript",
-      "Lidar com requisições concorrentes de forma eficiente",
-      "Otimização de queries com índices",
-      "Tratamento de erros e validação centralizados",
-      "Arquitetura de autenticação stateless",
-      "Setup multi-container com Docker Compose",
+      "Separar uma queda real de um preço “de” inflado",
+      "Perceber quando o layout da página mudou, em vez de salvar dado errado",
+      "Reenviar um post que falhou sem mandar duas vezes",
+      "Gerar imagens e vídeos curtos sem usar navegador",
+      "Recuar depois de um bloqueio, em vez de insistir"
     ],
     architecture: {
-      Backend: ["Node.js com TypeScript", "Express.js", "API RESTful", "Autenticação JWT"],
-      "Banco de dados": ["MongoDB", "Mongoose ODM", "Isolamento garantido em cada query"],
-      DevOps: ["Docker", "Docker Compose", "Setup multi-container"],
+      Pipeline: [
+        "Agendador",
+        "Coletor com Playwright",
+        "Validação e regras",
+        "Montagem do post"
+      ],
+      Dados: [
+        "SQLite",
+        "Histórico de preços",
+        "Backup diário"
+      ],
+      Mídia: [
+        "sharp para imagens",
+        "FFmpeg para vídeo"
+      ],
+      Controle: [
+        "Bot no Telegram",
+        "Alertas e resumo diário"
+      ]
     },
     security: [
-      "Autenticação com tokens JWT",
-      "Hash de senhas com bcryptjs",
-      "Tipagem TypeScript de ponta a ponta",
-      "Rate limiting",
-      "Configuração de CORS",
-      "Isolamento completo dos dados de cada usuário",
+      "Descontos de 90% ou mais são segurados como suspeitos",
+      "Intervalo mínimo entre posts",
+      "Uma checagem separada avisa quando o robô para",
+      "Páginas com falha guardam um trace para depuração",
+      "Segredos ficam fora do repositório"
     ],
-    takeaway:
-      "Design de API com segurança como padrão: autenticação, isolamento e validação desde o primeiro endpoint, e não adicionados depois.",
+    takeaway: "Um sistema completo que projetei, construí e operei sozinho, em que a maior parte do trabalho é decidir o que não publicar."
   },
-  "intelligence-log-extractor": {
-    title: "Intelligence Log Extractor",
-    tagline: "Extrai datas, valores e nomes de textos bagunçados em cinco idiomas.",
-    description:
-      "Pipeline de dados com backend em FastAPI que extrai informações estruturadas (datas, valores monetários, nomes) de texto não estruturado, lidando com formatos internacionais de data e moeda, com resultados salvos em PostgreSQL.",
-    kind: "Projeto pessoal",
-    topics: ["Engenharia de dados", "i18n", "ETL"],
-    problem:
-      "Extrair dados estruturados de texto livre na mão é lento e sujeito a erro, ainda mais entre idiomas e formatos regionais: 1.500,50 €, $1,500.50 e 1'500.00 CHF são o mesmo tipo de valor escrito de três jeitos.",
-    solution:
-      "Um backend em FastAPI com dashboard em Streamlit que extrai campos estruturados de arquivos de texto. Suporta português, inglês, alemão, francês e espanhol, formatos internacionais de data e formatos de moeda europeu, americano e suíço, com processamento em background e uma visão de análise ao vivo.",
+  "library-star": {
+    title: "Library Star",
+    tagline: "Um app de leitura offline para Android e Windows.",
+    description: "Acompanha o que você lê, importa grifos e histórico do Kindle, organiza os livros em uma tier list e fecha o ano com uma retrospectiva. Tudo fica no aparelho.",
+    kind: "Projeto pessoal, em testes",
+    topics: [
+      "Mobile",
+      "Offline-first",
+      "Importação de dados"
+    ],
+    problem: "O histórico de um leitor fica espalhado: grifos no Kindle, sessões em um arquivo exportado, notas em um caderno. Juntar tudo na mão demora mais do que ler.",
+    solution: "Uma única base em Next.js, exportada como site estático, roda como app Android pelo Capacitor e como app Windows pelo Tauri. Ele importa as exportações do Kindle e da Amazon, completa capas e sinopses com dados públicos e mantém a biblioteca no aparelho, sem precisar de conta.",
     challenges: [
-      "Detectar formatos de data em vários idiomas (dd/mm/aaaa, aaaa-mm-dd, formatos alemães)",
-      "Interpretar formatos de moeda europeu, americano e suíço",
-      "Extrair nomes Unicode com acentos",
-      "Construir um dashboard de análise interativo",
-      "Processar arquivos grandes como jobs em background",
-      "Escrever regras de extração sensíveis ao locale",
+      "Uma base de código em duas plataformas com bancos diferentes",
+      "Importar o mesmo arquivo de novo sem criar duplicados",
+      "Juntar livros duplicados mantendo notas e progresso",
+      "Nunca perder dados quando um salvamento falha ou o app vai para segundo plano",
+      "Ler código de barras de ISBN sem internet"
     ],
     architecture: {
-      Backend: ["FastAPI com async/await", "Validação com Pydantic", "Processamento com Pandas", "Tarefas em background"],
-      Análise: ["Dashboard em Streamlit", "Gráficos com Plotly", "Métricas ao vivo"],
-      "Banco de dados": ["PostgreSQL", "Histórico e acompanhamento de jobs"],
+      App: [
+        "Next.js com export estático",
+        "React e Framer Motion",
+        "Capacitor no Android",
+        "Tauri no Windows"
+      ],
+      Dados: [
+        "IndexedDB no Android",
+        "SQLite no Windows",
+        "Uma camada de dados para os dois"
+      ],
+      Lógica: [
+        "Funções puras e testadas para estatísticas, sequência e metas"
+      ]
     },
     security: [
-      "Validação de entrada com Pydantic",
-      "Tratamento de erros e logging",
-      "Containerização com Docker",
-      "Configuração por variáveis de ambiente",
+      "Os dados ficam no aparelho",
+      "Cópias automáticas antes de importar e juntar",
+      "Salvamento que falha tenta de novo e avisa o leitor",
+      "Testes automatizados na lógica de leitura e nos importadores"
     ],
-    takeaway:
-      "Engenharia de dados na parte menos glamourosa: formatos, locales e casos de borda, tratados por regras que dá para testar.",
+    takeaway: "Trabalho de produto do começo ao fim: design, duas plataformas e uma regra rígida de nunca perder os dados do leitor."
+  },
+  "legado-binario": {
+    title: "Legado Binário",
+    tagline: "Um mod de Minecraft em que você programa a fábrica em vez de construir.",
+    description: "Tem linguagem própria parecida com Python, um editor de código com depurador dentro do jogo e robôs que executam o que você escreve para minerar, colher, carregar e construir.",
+    kind: "Projeto pessoal, em alpha",
+    topics: [
+      "Design de linguagem",
+      "Mod de jogo",
+      "Ferramentas para devs"
+    ],
+    problem: "Mods de automação conectam máquinas que fazem sempre a mesma coisa. Elas não decidem: abastecer quando a fornalha esvazia, ou trocar de baú quando um enche.",
+    solution: "O mod adiciona a Runa, uma linguagem pequena que parece Python e tem nomes curtos em português, para quem nunca programou. O jogador escreve código em um computador dentro do jogo, e robôs e máquinas executam. Algoritmos melhores rendem mais.",
+    challenges: [
+      "Desenhar uma linguagem que um iniciante entenda de primeira",
+      "Rodar o código dos jogadores com segurança dentro do jogo",
+      "Construir um editor com sublinhado de erro, breakpoints e variáveis",
+      "Fazer código simples sempre funcionar e código bom valer a pena",
+      "Funcionar junto com outros mods populares"
+    ],
+    architecture: {
+      Linguagem: [
+        "Runa",
+        "Contador de instruções",
+        "Depurador com breakpoints"
+      ],
+      Jogo: [
+        "Java",
+        "Robôs, sensores e rede de dados",
+        "Máquinas animadas"
+      ],
+      Ferramentas: [
+        "Gradle",
+        "Modelos e receitas gerados",
+        "Scripts Python para os assets"
+      ]
+    },
+    security: [
+      "Testes da linguagem rodam em todo build",
+      "Testes de jogo rodam dentro de um servidor de verdade",
+      "O tamanho do programa é limitado, medido em instruções",
+      "Todo bloco tem dono, então ninguém mexe no robô de outro jogador"
+    ],
+    takeaway: "Uma linguagem, o editor dela e o mundo que ela controla, desenhados juntos."
   },
   "public-tender-radar": {
     title: "Public Tender Radar",
     tagline: "Encontra licitações públicas e calcula o quanto cada uma combina com a empresa.",
-    description:
-      "Backend de uma plataforma de licitações que ajuda empresas a descobrir editais públicos no Brasil: scraping com Playwright em vários portais, score de aderência baseado em palavras-chave, servido por uma API REST em FastAPI sobre MySQL.",
+    description: "Busca suas palavras-chave no portal nacional de contratações, salva o que encontra e dá a cada licitação uma nota de 0 a 100, com o motivo.",
     kind: "Projeto pessoal",
-    topics: ["Web scraping", "Matching", "Multi-tenant"],
-    problem:
-      "Empresas têm dificuldade para encontrar licitações que combinem com elas. Acompanhar vários portais do governo na mão é lento, sujeito a erro e faz oportunidades relevantes passarem despercebidas.",
-    solution:
-      "O backend de uma plataforma que descobre licitações e as pontua contra o perfil de cada empresa. Faz scraping de vários portais brasileiros, dá a cada licitação um score de aderência de 0 a 100, suporta português, inglês e alemão, e atende vários usuários por empresa com notificações.",
+    topics: [
+      "Web scraping",
+      "Matching",
+      "Full stack"
+    ],
+    problem: "Os órgãos públicos publicam milhares de licitações, e a maioria não tem nada a ver com cada empresa. Lendo na mão, é fácil perder as que importam.",
+    solution: "Um scraper em Playwright busca no portal PNCP, remove duplicados e detecta a categoria. Um backend em FastAPI guarda os resultados e dá a nota com regras ponderadas. Um app em React cuida de palavras-chave, filtros, favoritos e arquivados.",
     challenges: [
-      "Matching por palavras-chave entre várias fontes de dados",
-      "Um scraper confiável para vários portais com Playwright",
-      "Desenhar o score de aderência de 0 a 100",
-      "Internacionalização em três idiomas",
-      "Manter os dados consistentes entre as fontes de scraping",
-      "Lidar com páginas dinâmicas e medidas anti-scraping",
-      "Isolamento de dados multi-tenant",
-      "Queries rápidas em uma tabela grande de licitações",
+      "Fazer scraping de uma página dinâmica sem estrutura fixa",
+      "Achar duplicados por ID, por título e órgão e por títulos parecidos",
+      "Uma nota que sempre dá para explicar",
+      "Uma interface comum, para adicionar outros portais depois"
     ],
     architecture: {
-      Backend: ["FastAPI (Python), async", "SQLAlchemy ORM", "Validação com Pydantic", "Autenticação JWT com bcrypt", "API REST"],
-      Scraping: ["Automação de navegador com Playwright", "Extração em vários portais"],
-      "Banco de dados": ["MySQL 8", "SQLAlchemy ORM", "Queries indexadas"],
+      Backend: [
+        "FastAPI",
+        "SQLAlchemy",
+        "JWT e bcrypt"
+      ],
+      Scraping: [
+        "Playwright",
+        "Portal PNCP"
+      ],
+      Frontend: [
+        "React e TypeScript",
+        "Tailwind CSS"
+      ],
+      "Banco de dados": [
+        "MySQL ou SQLite"
+      ]
     },
     security: [
-      "Autenticação baseada em JWT",
-      "Hash de senhas com bcrypt",
-      "Validação de entrada com Pydantic",
-      "Configuração de CORS",
-      "Queries parametrizadas via ORM",
-      "Configuração por variáveis de ambiente",
-      "Isolamento de dados multi-tenant",
+      "Toda rota de usuário exige login",
+      "A API não sobe sem uma chave secreta forte",
+      "Documentos só são baixados do portal oficial",
+      "Links de troca de senha expiram e funcionam uma vez"
     ],
-    takeaway:
-      "O mesmo problema que resolvo no trabalho, fazer scraping de portais que nunca foram feitos para isso, aplicado a outro domínio e embrulhado em uma API multi-tenant.",
-  },
+    takeaway: "O problema que resolvo no trabalho, ler portais que nunca foram feitos para isso, aplicado a outra área."
+  }
 };
 
 export const projectsPt: Project[] = projectsEn.map((p) => ({

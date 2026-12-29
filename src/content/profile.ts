@@ -5,7 +5,7 @@ export const profile = {
   role: "Software Engineer, Backend & Automation",
   location: "São Paulo, Brazil",
   email: "erickpassetti23@gmail.com",
-  github: "https://github.com/Passetti-cmd",
+  github: "https://github.com/Erick-Passetti",
   linkedin: "https://www.linkedin.com/in/erick-passetti",
   summary:
     "Backend engineer building resilient automation systems with Node.js, TypeScript and AWS.",
@@ -34,44 +34,36 @@ export type Metric = {
 };
 
 export const metrics: Metric[] = [
-  { label: "Production robots I own and operate", after: 6, unit: "", display: "5–6" },
-  { label: "Average quote runtime", before: 7, after: 3, unit: "min", approx: true },
-  { label: "Error rate after hardening", before: 35, after: 8, unit: "%", approx: true },
+  // With no "before", `after` is only the number of segments in the bar.
+  { label: "Insurance quotes generated every week", after: 6, unit: "", display: "1,000+" },
+  { label: "Average quote runtime after a rebuild", before: 7, after: 3, unit: "min", approx: true },
+  { label: "Monthly failure rate after the same rebuild", before: 35, after: 4, unit: "%", approx: true },
 ];
 
 export const about = [
   "I build and operate automation-heavy backend systems in production with Node.js, TypeScript and Python.",
   "I like problems where the system I depend on keeps changing under me: third-party portals, flaky networks, moving selectors. My approach is to make failures visible first (logs, traces, metrics), then make them boring (retries, idempotency, clear runbooks).",
-  "I lived and studied in Orlando, FL (2017–2019), so I work comfortably in English and in US-style teams. I’m finishing an associate’s degree in Systems Analysis and Development (December 2026).",
+  "I lived and studied in Orlando, FL (2017–2019), and I use English professionally. I finished my degree in Systems Analysis and Development in December 2026.",
 ];
 
 export type SkillGroup = { title: string; skills: string[] };
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Core",
-    skills: ["Node.js", "TypeScript", "JavaScript", "Python", "SQL", "Playwright"],
-  },
-  {
     title: "Backend",
-    skills: ["REST APIs", "Express", "FastAPI", "JWT auth", "MySQL", "PostgreSQL", "MongoDB"],
+    skills: ["TypeScript", "JavaScript", "Python", "SQL", "Node.js", "FastAPI", "Flask", "REST APIs"],
   },
   {
-    title: "Cloud & DevOps",
-    skills: [
-      "AWS EC2",
-      "AWS S3",
-      "CloudWatch",
-      "IAM",
-      "Docker",
-      "CI/CD",
-      "Git & GitHub",
-      "Logs, traces, metrics",
-    ],
+    title: "Automation and AI",
+    skills: ["Playwright", "Puppeteer", "Web scraping", "End-to-end testing", "Power Automate", "RAG", "OpenAI API", "AI agents"],
+  },
+  {
+    title: "Cloud",
+    skills: ["AWS ECS Fargate", "Lambda", "EC2", "S3", "IAM", "CloudWatch", "Docker", "GitHub Actions"],
   },
   {
     title: "Data",
-    skills: ["Pandas", "NumPy", "ETL pipelines", "Power BI"],
+    skills: ["MySQL", "PostgreSQL", "SQLite", "DynamoDB", "MongoDB", "pandas", "ETL", "Power BI"],
   },
 ];
 
@@ -93,19 +85,17 @@ export const experience: ExperienceItem[] = [
     company: "Saúde Bliss",
     start: "Mar 2025",
     end: "Present",
-    location: "São Paulo, hybrid",
+    location: "São Paulo, remote",
     type: "Full-time",
     current: true,
-    summary:
-      "Backend and automation engineering for an insurtech platform used by health insurance brokers.",
+    summary: "Automation for health insurance brokers.",
     highlights: [
-      "Own and maintain a fleet of 5–6 production Playwright robots (TypeScript/Node.js) that automate insurance quoting across major Brazilian health insurers’ portals.",
-      "Added observability to the robots (structured logs, traces, CloudWatch metrics) to detect and diagnose failures faster.",
-      "Continuously refactor and harden automations as third-party portals change.",
-      "Created repositories and standardized project templates (Golden Path) so new services start from a consistent structure.",
-      "Operate services on AWS (EC2, S3, CloudWatch) and configure IAM policies for access control.",
-      "Write and run MySQL queries to support backend operations and data consistency.",
-      "Onboarded three senior engineers to the quoting robots and advise on robot architecture decisions.",
+      "Rebuilt a critical quoting robot overnight and validated it with 150+ test runs: average runtime went from ~7 to ~3 minutes and the monthly failure rate from ~35% to ~4%.",
+      "Run production robots in TypeScript and Python that generate 1,000+ quotes a week on insurer portals.",
+      "Built the broker registration system from scratch (5 robots, an API and MySQL on AWS). It syncs 2,500+ brokers every hour and saves about 15 minutes of manual work per broker.",
+      "Built a health check that alerts on Slack and triggers a Claude agent, which opens a pull request with a proposed fix. Some of those fixes have already been approved.",
+      "Gather requirements, run demos and resolve incidents directly with the quoting team and brokerages.",
+      "Expanded the monitoring dashboard used by about 30 people, and walked three new senior engineers through the codebase.",
     ],
   },
   {
@@ -116,9 +106,9 @@ export const experience: ExperienceItem[] = [
     location: "São Paulo, on-site",
     type: "Internship",
     highlights: [
-      "Built SQL and Python ETL pipelines that improved data consistency and reporting reliability.",
-      "Automated recurring data workflows to reduce manual effort.",
-      "Delivered Power BI dashboards and translated business requirements into data models.",
+      "Built a tool with RAG and the OpenAI API that turns a spreadsheet into a finished report. The team still uses it as a template.",
+      "Built SQL and Python ETL pipelines, Power BI dashboards and Power Automate flows.",
+      "Cleaned and structured data with pandas, and some PySpark.",
     ],
   },
   {
@@ -129,9 +119,8 @@ export const experience: ExperienceItem[] = [
     location: "São Paulo, on-site",
     type: "Full-time",
     highlights: [
-      "Supported ERP systems, networks and end-user infrastructure in a retail environment.",
-      "Automated routine tasks and data organization to improve reporting efficiency.",
-      "Gathered requirements from business users and turned them into technical adjustments.",
+      "Supported ERP systems and networks.",
+      "Automated routine tasks with PowerShell scripts.",
     ],
   },
 ];
@@ -148,11 +137,10 @@ export type EducationItem = {
 
 export const education: EducationItem[] = [
   {
-    degree: "Associate’s degree",
+    degree: "Technology degree",
     field: "Systems Analysis and Development",
     institution: "Universidade São Judas Tadeu",
     period: "Jun 2024 – Dec 2026",
-    status: "In progress",
     note: "Software engineering fundamentals, backend development, databases and systems architecture.",
   },
   {
@@ -161,7 +149,7 @@ export const education: EducationItem[] = [
     institution: "Bridgewater Middle School",
     period: "Feb 2017 – Feb 2019",
     location: "Orlando, FL, USA",
-    note: "Two years of school in the US, where I became fluent in English.",
+    note: "Two years of school in the US.",
   },
 ];
 
@@ -174,27 +162,27 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
+    title: "AWS Cloud Practitioner",
+    issuer: "Amazon Web Services",
+    date: "In progress",
+    skills: ["AWS", "Cloud"],
+  },
+  {
+    title: "Google IT Automation with Python",
+    issuer: "Google",
+    date: "2026",
+    skills: ["Python", "Automation"],
+  },
+  {
     title: "IBM Full Stack Software Developer",
     issuer: "IBM",
     date: "2025",
     skills: ["Node.js", "SQL", "DevOps", "Cloud"],
   },
   {
-    title: "Advanced JavaScript and TypeScript",
-    issuer: "Udemy",
-    date: "Mar 2025",
-    skills: ["JavaScript", "TypeScript", "Node.js", "REST APIs"],
-  },
-  {
     title: "CS50’s Introduction to Artificial Intelligence with Python",
     issuer: "HarvardX",
-    date: "Dec 2024",
-    skills: ["Python", "Machine learning", "Deep learning", "AI"],
-  },
-  {
-    title: "Data Scientist: The Complete Course",
-    issuer: "Udemy",
-    date: "Nov 2024",
-    skills: ["Python", "SQL", "Power BI"],
+    date: "2024",
+    skills: ["Python", "Machine learning", "AI"],
   },
 ];

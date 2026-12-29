@@ -46,7 +46,7 @@ export const ui = {
     sections: {
       workIntro: "Three roles, from IT support to running backend automation in production.",
       projectsIntro:
-        "Things I built on my own time to go deeper on APIs, data and scraping. Each one links to a write-up and the code.",
+        "Things I built on my own time, mostly because I wanted them to exist. Each one has a write-up.",
       skillsIntro: "Tools I’ve used in production and in personal projects.",
       certifications: "Certifications",
     },
@@ -129,7 +129,7 @@ export const ui = {
     sections: {
       workIntro: "Três cargos, do suporte de TI até rodar automação backend em produção.",
       projectsIntro:
-        "Coisas que construí no meu tempo livre para me aprofundar em APIs, dados e scraping. Cada um tem um texto explicando e o código.",
+        "Coisas que construí no meu tempo livre, quase sempre porque eu queria que existissem. Cada uma tem um texto explicando.",
       skillsIntro: "Ferramentas que usei em produção e em projetos pessoais.",
       certifications: "Certificações",
     },
