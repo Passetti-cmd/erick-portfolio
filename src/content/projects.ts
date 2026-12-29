@@ -13,7 +13,6 @@ export type Project = {
   /** Animated illustration, relative to public/projects/. */
   image: string;
   /** Takes the large slot at the top of the projects section. */
-  featured?: boolean;
   problem: string;
   solution: string;
   challenges: string[];
@@ -27,7 +26,6 @@ export const projects: Project[] = [
     id: "book-finds",
     title: "Book Finds",
     image: "book-finds.svg",
-    featured: true,
     stack: [
       "TypeScript",
       "Node.js",
