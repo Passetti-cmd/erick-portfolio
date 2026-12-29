@@ -71,7 +71,7 @@ const Hero = () => {
 
       <div className="page relative">
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <h1
               id="hero-title"
               className="display text-[clamp(4.5rem,17vw,10.5rem)] leading-[0.86] tracking-[-0.03em]"
@@ -130,7 +130,7 @@ const Hero = () => {
           </div>
 
           <motion.div
-            className="lg:col-span-6"
+            className="min-w-0 lg:col-span-6"
             initial={{ opacity: 0, y: 24, scale: 0.98 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 1, delay: 0.45, ease }}

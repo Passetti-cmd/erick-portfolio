@@ -19,6 +19,7 @@ const Stack = ({ items }: { items: string[] }) => {
 
 const RepoLink = ({ project }: { project: Project }) => {
   const { t } = useContent();
+  if (!project.githubUrl) return null;
   return (
   <a
     href={project.githubUrl}
@@ -32,7 +33,18 @@ const RepoLink = ({ project }: { project: Project }) => {
   );
 };
 
-/** Large slot for the lead project (browser-fleet, once it ships). */
+const Illustration = ({ project, className = "" }: { project: Project; className?: string }) => (
+  <img
+    src={`${import.meta.env.BASE_URL}projects/${project.image}`}
+    alt=""
+    width={640}
+    height={320}
+    loading="lazy"
+    className={`h-auto w-full rounded-xl ${className}`}
+  />
+);
+
+/** Large slot for the lead project. */
 const Featured = ({ project }: { project: Project }) => (
   <article className="group relative mb-6 overflow-hidden rounded-3xl border border-rule bg-surface p-7 transition-colors hover:border-ink/40 md:p-10">
     <p className="text-ink3">{project.kind}</p>
@@ -42,6 +54,7 @@ const Featured = ({ project }: { project: Project }) => (
       </Link>
     </h3>
     <p className="mt-4 max-w-[52ch] text-[1.15rem] text-ink">{project.description}</p>
+    <Illustration project={project} className="mt-8" />
     <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
       <Stack items={project.stack} />
       <div className="flex items-center gap-2">
@@ -71,6 +84,7 @@ const Row = ({ project }: { project: Project }) => (
         </div>
         <p className="mt-2 max-w-[56ch] text-[1.1rem] text-ink">{project.tagline}</p>
         <p className="mt-2 max-w-[66ch] text-ink2">{project.description}</p>
+        <Illustration project={project} className="mt-6 max-w-[520px]" />
         <div className="mt-5">
           <Stack items={project.stack} />
         </div>
