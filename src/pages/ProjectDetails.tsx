@@ -50,15 +50,17 @@ const ProjectDetails = () => {
           </DisplayHeading>
           <p className="mt-6 max-w-[40ch] text-[1.4rem] leading-snug">{project.tagline}</p>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary"
-            >
-              <Github className="h-4 w-4" />
-              {t.project.code}
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-primary"
+              >
+                <Github className="h-4 w-4" />
+                {t.project.code}
+              </a>
+            )}
             <ul className="flex flex-wrap gap-1.5" aria-label={t.projects.stack}>
               {project.stack.map((t) => (
                 <li key={t} className="chip text-[0.82rem]">
@@ -67,6 +69,13 @@ const ProjectDetails = () => {
               ))}
             </ul>
           </div>
+          <img
+            src={`${import.meta.env.BASE_URL}projects/${project.image}`}
+            alt=""
+            width={640}
+            height={320}
+            className="mt-10 h-auto w-full max-w-[760px] rounded-2xl"
+          />
         </header>
 
         <Block title={t.project.problem}>
