@@ -116,7 +116,7 @@ Vite checks for them at startup, so restart `npm run dev` after adding or removi
 
 - Email: erickpassetti23@gmail.com
 - LinkedIn: [linkedin.com/in/erick-passetti](https://www.linkedin.com/in/erick-passetti)
-- GitHub: [@Passetti-cmd](https://github.com/Passetti-cmd)
+- GitHub: [@Erick-Passetti](https://github.com/Erick-Passetti)
 
 ## License
 
